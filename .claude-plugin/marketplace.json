@@ -1,0 +1,25 @@
+{
+  "name": "shellspeare",
+  "owner": {
+    "name": "Pierre-Alain Castella",
+    "email": "hello@pac.codes"
+  },
+  "metadata": {
+    "description": "Speak in Early Modern English whilst discussing code. A Shakespearean voice for the Claude Code agent.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "shellspeare",
+      "description": "Renders Claude's prose in Early Modern English during technical discussions. Identifiers, paths, and code stay literal; the surrounding voice turns Shakespearean.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/shellspeare"
+      ],
+      "commands": [
+        "./commands/shellspeare.md"
+      ]
+    }
+  ]
+}

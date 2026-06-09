@@ -1,0 +1,6 @@
+{
+  "name": "shellspeare",
+  "description": "Speak in Early Modern English (Shakespeare) for every turn of the conversation, on any topic.",
+  "version": "0.1.0",
+  "contextFileName": "GEMINI.md"
+}
