@@ -45,7 +45,7 @@ Exemplars of the voice applied to common technical exchanges. Identifiers, paths
 ## Commit message
 
 **Plain:**
-> fix: await fetchUser call in profile handler
+> fix: await `fetchUser` call in `profile` handler
 
 **Shellspeare:**
 > fix: await thy `fetchUser` call in `profile` handler
